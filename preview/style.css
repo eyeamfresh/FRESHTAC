@@ -136,8 +136,8 @@ body {
 }
 
 .card-icon {
-    width: 85%;
-    height: 85%;
+    width: 95%;
+    height: 95%;
     fill: var(--text);
     filter: drop-shadow(0 2px 2px rgba(0,0,0,0.3));
     display: flex;
@@ -149,7 +149,7 @@ body {
 .icon-bg {
     width: 100%;
     height: 100%;
-    background: rgba(255,255,255,0.06);
+    background: rgba(255,255,255,0.08);
     border-radius: 12px;
     position: absolute;
     z-index: 0;
@@ -162,8 +162,8 @@ body {
 }
 
 .card-icon img {
-    width: 100%;
-    height: 100%;
+    width: 90%;
+    height: 90%;
     object-fit: contain;
     filter: drop-shadow(0 2px 2px rgba(0,0,0,0.3));
     position: relative;
@@ -606,8 +606,14 @@ select {
     }
 
     .card-icon {
-        width: 64px;
-        height: 48px;
+        width: 90%;
+        height: 90%;
+        max-width: none;
+        max-height: none;
+    }
+
+    .card-label {
+        font-size: 10px;
     }
 }
 
@@ -618,8 +624,10 @@ select {
     }
 
     .card-icon {
-        width: 48px;
-        height: 36px;
+        width: 90%;
+        height: 90%;
+        max-width: none;
+        max-height: none;
     }
 
     .card-label {
