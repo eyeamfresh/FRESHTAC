@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ==================== BASE THEME ==================== -->
+    <style name="Theme.FRESHTAC.Base" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/theme_bg</item>
+        <item name="colorPrimary">@color/theme_accent</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">#121212</item>
+    </style>
+
+    <!-- ==================== THEME 1: DARK MIDNIGHT ==================== -->
+    <style name="Theme.FRESHTAC.DarkMidnight" parent="Theme.FRESHTAC.Base">
+        <item name="theme_bg">#121212</item>
+        <item name="theme_accent">#00FF00</item>
+        <item name="theme_card">#1E1E1E</item>
+        <item name="theme_border">#333333</item>
+        <item name="theme_text">#FFFFFF</item>
+        <item name="theme_text_dim">#666666</item>
+        <item name="theme_surface">#1A1A1A</item>
+    </style>
+
+    <!-- ==================== THEME 2: NEON CYBER ==================== -->
+    <style name="Theme.FRESHTAC.NeonCyber" parent="Theme.FRESHTAC.Base">
+        <item name="theme_bg">#050505</item>
+        <item name="theme_accent">#00FFFF</item>
+        <item name="theme_card">#0A0A0A</item>
+        <item name="theme_border">#00FFFF</item>
+        <item name="theme_text">#00FFFF</item>
+        <item name="theme_text_dim">#44AAAA</item>
+        <item name="theme_surface">#0A0A0A</item>
+    </style>
+
+    <!-- ==================== THEME 3: OCEAN DEEP ==================== -->
+    <style name="Theme.FRESHTAC.OceanDeep" parent="Theme.FRESHTAC.Base">
+        <item name="theme_bg">#0B1C2C</item>
+        <item name="theme_accent">#00BFFF</item>
+        <item name="theme_card">#12263A</item>
+        <item name="theme_border">#1E4A6B</item>
+        <item name="theme_text">#E0F7FF</item>
+        <item name="theme_text_dim">#6BA4C4</item>
+        <item name="theme_surface">#12263A</item>
+    </style>
+
+    <!-- ==================== THEME 4: FOREST GREEN ==================== -->
+    <style name="Theme.FRESHTAC.ForestGreen" parent="Theme.FRESHTAC.Base">
+        <item name="theme_bg">#1B261B</item>
+        <item name="theme_accent">#228B22</item>
+        <item name="theme_card">#233323</item>
+        <item name="theme_border">#3A5A3A</item>
+        <item name="theme_text">#CCFFCC</item>
+        <item name="theme_text_dim">#8FA08F</item>
+        <item name="theme_surface">#233323</item>
+    </style>
+
+    <!-- ==================== THEME 5: SUNSET ORANGE ==================== -->
+    <style name="Theme.FRESHTAC.SunsetOrange" parent="Theme.FRESHTAC.Base">
+        <item name="theme_bg">#2E1B14</item>
+        <item name="theme_accent">#FF4500</item>
+        <item name="theme_card">#3A221A</item>
+        <item name="theme_border">#6B3A2A</item>
+        <item name="theme_text">#FFE4CC</item>
+        <item name="theme_text_dim">#B57A6A</item>
+        <item name="theme_surface">#3A221A</item>
+    </style>
+
+    <!-- ==================== THEME 6: ROYAL PURPLE ==================== -->
+    <style name="Theme.FRESHTAC.RoyalPurple" parent="Theme.FRESHTAC.Base">
+        <item name="theme_bg">#2A1A3A</item>
+        <item name="theme_accent">#8A2BE2</item>
+        <item name="theme_card">#33224A</item>
+        <item name="theme_border">#5A3A7A</item>
+        <item name="theme_text">#E6CCFF</item>
+        <item name="theme_text_dim">#9A7AB0</item>
+        <item name="theme_surface">#33224A</item>
+    </style>
+
+    <!-- ==================== THEME 7: STEEL BLUE ==================== -->
+    <style name="Theme.FRESHTAC.SteelBlue" parent="Theme.FRESHTAC.Base">
+        <item name="theme_bg">#1A2A3A</item>
+        <item name="theme_accent">#4682B4</item>
+        <item name="theme_card">#223344</item>
+        <item name="theme_border">#3A5A7A</item>
+        <item name="theme_text">#CCE0F0</item>
+        <item name="theme_text_dim">#7A9AB0</item>
+        <item name="theme_surface">#223344</item>
+    </style>
+
+    <!-- ==================== THEME 8: CARBON GRAY ==================== -->
+    <style name="Theme.FRESHTAC.CarbonGray" parent="Theme.FRESHTAC.Base">
+        <item name="theme_bg">#1A1A1A</item>
+        <item name="theme_accent">#808080</item>
+        <item name="theme_card">#252525</item>
+        <item name="theme_border">#3A3A3A</item>
+        <item name="theme_text">#E0E0E0</item>
+        <item name="theme_text_dim">#707070</item>
+        <item name="theme_surface">#252525</item>
+    </style>
+</resources>

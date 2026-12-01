@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="theme_bg" format="color" />
+    <attr name="theme_accent" format="color" />
+    <attr name="theme_card" format="color" />
+    <attr name="theme_border" format="color" />
+    <attr name="theme_text" format="color" />
+    <attr name="theme_text_dim" format="color" />
+    <attr name="theme_surface" format="color" />
+</resources>

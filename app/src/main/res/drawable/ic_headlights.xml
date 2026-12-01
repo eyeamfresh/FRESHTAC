@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="40dp"
+    android:viewportWidth="48"
+    android:viewportHeight="40">
+    <circle
+        android:fillColor="#FFFFFF"
+        android:cx="16"
+        android:cy="20"
+        android:r="8"/>
+    <circle
+        android:fillColor="#FFFFFF"
+        android:cx="32"
+        android:cy="20"
+        android:r="8"/>
+    <rect
+        android:fillColor="#FFFFFF"
+        android:width="16"
+        android:height="2"
+        android:x="16"
+        android:y="19"/>
+</vector>

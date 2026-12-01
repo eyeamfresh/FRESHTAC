@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">FRESHTAC</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="menu">Menu</string>
+    <string name="control">Control</string>
+    <string name="customize">Customize</string>
+    <string name="circle">Circle</string>
+    <string name="debug_mode">Debug Mode</string>
+    <string name="disconnected">DISCONNECTED</string>
+    <string name="connected">CONNECTED</string>
+    <string name="voltage_label">VOLTAGE</string>
+    <string name="temp_label">OUTSIDE TEMP</string>
+    <string name="elev_label">ELEVATION</string>
+</resources>
